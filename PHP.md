@@ -1,1 +1,1 @@
-brew services start php
+`brew services start php`
